@@ -1,4 +1,4 @@
-<h1 align="center">📦 FedEx DCA Management System</h1>
+<h1 align="center">📦 Reimagining DCA Management with Digital & AI</h1>
 
 <p align="center">
   <b>From Overdue Invoice to Intelligent Recovery</b><br/>
@@ -173,12 +173,12 @@ an overdue invoice into a closed recovery case with full accountability.
   </tr>
   <tr>
     <td>111723203024</td>
-    <td>DHINESH</td>
+    <td>DHINESH B</td>
     <td>Team Leader & System Architect</td>
   </tr>
   <tr>
     <td>111723203038</td>
-    <td>KG JAGADISH</td>
+    <td>JAGADISH KG</td>
     <td>Backend & Integration Engineer</td>
   </tr>
   <tr>
@@ -190,7 +190,4 @@ an overdue invoice into a closed recovery case with full accountability.
 
 <hr/>
 
-<p align="center">
-  🚀 <b>Designed for scalability, transparency, and enterprise recovery excellence</b><br/>
-  🏆 <i>Hackathon‑ready | Judge‑friendly | Production‑inspired</i>
-</p>
+
