@@ -1,167 +1,196 @@
-<h1 align="center">🚀 FedEx DCA Management System</h1>
+<h1 align="center">📦 FedEx DCA Management System</h1>
 
 <p align="center">
-  <b>An Enterprise‑Grade, AI‑Driven Debt Collection Orchestration Platform</b><br/>
-  From Overdue Invoice to Recovery — Automated, Governed, Transparent
+  <b>From Overdue Invoice to Intelligent Recovery</b><br/>
+  Enterprise‑grade, AI‑driven Debt Collection Orchestration Platform
 </p>
 
 <hr/>
 
-<h2>📌 Overview</h2>
-<p>
-The <b>FedEx DCA Management System</b> is a full end‑to‑end, role‑based enterprise platform designed to 
-automate and govern the lifecycle of overdue invoice recovery.
-</p>
+<h2>🚀 Project Overview</h2>
 
 <p>
-It bridges the gap between <b>FedEx Billing Systems</b> and <b>External Debt Collection Agencies (DCAs)</b>
-using intelligent automation, SLA governance, and real‑time visibility.
+The <b>FedEx DCA Management System</b> is a secure, role‑based, enterprise web application
+designed to automate and govern the complete lifecycle of overdue invoice recovery.
+</p>
+
+<p>
+The platform intelligently connects FedEx billing systems, AI‑driven prioritization,
+Debt Collection Agencies (DCAs), and compliance auditing into a single, transparent
+and scalable recovery ecosystem.
 </p>
 
 <hr/>
 
-<h2>🎯 Problem Statement</h2>
+<h2>🎯 Key Objectives</h2>
+
 <ul>
-  <li>Manual handling of overdue invoices leads to delays and revenue leakage</li>
-  <li>Lack of transparency in DCA performance and SLA adherence</li>
-  <li>No centralized audit trail for compliance and governance</li>
-  <li>Operational teams spend time chasing instead of deciding</li>
-</ul>
-
-<p><b>Our solution eliminates manual chasing and replaces it with automated, accountable workflows.</b></p>
-
-<hr/>
-
-<h2>💡 Solution Highlights</h2>
-<ul>
-  <li>🔐 Secure role‑based access control</li>
-  <li>🤖 AI‑driven case prioritization and scoring</li>
-  <li>📊 Real‑time dashboards for FedEx stakeholders</li>
-  <li>⏱ Automated SLA tracking and escalations</li>
-  <li>📑 Complete audit trails for compliance</li>
+  <li>Automate overdue invoice intake from billing systems</li>
+  <li>Apply AI‑based risk scoring and prioritization</li>
+  <li>Auto‑assign optimal DCAs based on performance and SLA</li>
+  <li>Ensure strict SLA governance and escalation tracking</li>
+  <li>Provide full transparency through dashboards and audit trails</li>
 </ul>
 
 <hr/>
 
-<h2>🏗️ End‑to‑End Application Flow</h2>
+<h2>👥 Role‑Based Access Model</h2>
 
-<ol>
+<ul>
+  <li><b>FedEx Admin</b> – System governance, SLA/SOP configuration, DCA onboarding</li>
+  <li><b>FedEx Finance / Ops</b> – Operational monitoring, escalations, case closure</li>
+  <li><b>DCA Users</b> – Execute recovery actions on assigned cases only</li>
+  <li><b>Auditors</b> – Read‑only access for compliance and risk review</li>
+</ul>
+
+<hr/>
+
+<h2>🔄 End‑to‑End Recovery Pipeline</h2>
+
+<p>
+The system follows a clearly defined, intelligence‑driven pipeline that transforms
+an overdue invoice into a closed recovery case with full accountability.
+</p>
+
+<h3>📌 Step‑by‑Step Process</h3>
+
+<ul>
   <li><b>Billing</b> – Invoice generated in FedEx billing system</li>
   <li><b>Overdue</b> – Invoice crosses due‑date threshold</li>
-  <li><b>Ingestion</b> – Overdue data enters platform via secure APIs</li>
-  <li><b>Intelligence</b> – AI scores risk and recovery priority</li>
-  <li><b>Assignment</b> – Optimal DCA is auto‑assigned</li>
-  <li><b>Governance</b> – SLA timers and escalation rules activate</li>
+  <li><b>Ingestion</b> – Secure API ingestion into DCA platform</li>
+  <li><b>Intelligence</b> – AI evaluates risk, ageing, and priority</li>
+  <li><b>Assignment</b> – Best‑fit DCA auto‑allocated</li>
+  <li><b>Governance</b> – SLA timers and escalation rules enforced</li>
   <li><b>Execution</b> – DCA performs recovery actions</li>
-  <li><b>Closure</b> – Payment received and case auto‑closed</li>
-</ol>
-
-<hr/>
-
-<h2>👥 User Roles & Responsibilities</h2>
-
-<h3>🧑‍💼 FedEx Admin (System Owner)</h3>
-<ul>
-  <li>User & role management</li>
-  <li>DCA onboarding and lifecycle control</li>
-  <li>SOP and SLA configuration</li>
-  <li>Escalation rule definition</li>
-  <li>System‑wide analytics and governance</li>
+  <li><b>Recovery</b> – Payment collected from customer</li>
+  <li><b>Closure</b> – Case closed with audit trail</li>
 </ul>
 
-<h3>📈 FedEx Finance / Operations</h3>
-<ul>
-  <li>Monitor overdue invoices</li>
-  <li>Track DCA performance</li>
-  <li>View ageing buckets (30/60/90+)</li>
-  <li>Handle escalations and interventions</li>
-</ul>
+<h3>🧠 Visual Pipeline Flow</h3>
 
-<h3>🏢 DCA Users (External Agencies)</h3>
-<ul>
-  <li>View only assigned cases</li>
-  <li>Update recovery actions (call, email, visit)</li>
-  <li>Update payment status</li>
-  <li>No access to internal FedEx data</li>
-</ul>
+<img width="1060" height="597" alt="Screenshot 2026-01-10 100735" src="https://github.com/user-attachments/assets/c12914e7-b3d3-4b13-9f10-4546cfd854d8" />
 
-<h3>🔍 Auditors (Compliance & Risk)</h3>
-<ul>
-  <li>Read‑only access</li>
-  <li>Audit trails and activity logs</li>
-  <li>SLA adherence verification</li>
-  <li>Escalation history review</li>
-</ul>
 
-<hr/>
 
-<h2>🧠 AI & Intelligence Layer</h2>
-<p>
-The AI service evaluates each overdue case using configurable rules and scoring logic:
 </p>
-<ul>
-  <li>Invoice ageing</li>
-  <li>Historical payment behavior</li>
-  <li>Customer risk profile</li>
-  <li>DCA past performance</li>
-</ul>
 
-<p>
-Based on this, the system assigns <b>priority</b>, <b>risk score</b>, and <b>best DCA</b> automatically.
+<p align="center">
+  <i>Figure: Intelligent pipeline from overdue invoice to recovery closure</i>
 </p>
 
 <hr/>
 
-<h2>🛠️ Technology Stack</h2>
+<h2>🧩 System Architecture</h2>
 
 <ul>
-  <li>🌐 Frontend: React.js (JSX, Vite)</li>
-  <li>⚙️ Backend: Node.js + Express</li>
-  <li>🤖 AI Service: Python (Flask / FastAPI)</li>
-  <li>🗄️ Database: MySQL</li>
-  <li>🔐 Authentication: Role‑Based Access Control</li>
+  <li><b>Frontend:</b> React (JSX, role‑based routing)</li>
+  <li><b>Backend:</b> Node.js + Express (business logic & APIs)</li>
+  <li><b>AI Service:</b> Python microservice (scoring & assignment)</li>
+  <li><b>Database:</b> MySQL (cases, invoices, SLAs, audit logs)</li>
 </ul>
 
 <hr/>
 
-<h2>📁 Project Structure</h2>
+<h2>🛡️ Enterprise‑Grade Capabilities</h2>
 
-<pre>
-fedex-dca-management-system/
-│
-├── frontend/        (React JSX)
-├── backend/         (Node + Express)
-├── ai-service/      (Python AI Engine)
-├── docs/            (PPTs, Diagrams)
-└── README.md
-</pre>
-
-<hr/>
-
-<h2>🚦 Key Benefits</h2>
 <ul>
-  <li>Zero manual chasing</li>
-  <li>Faster recovery cycles</li>
-  <li>Complete transparency</li>
-  <li>Audit‑ready compliance</li>
-  <li>Scalable enterprise architecture</li>
+  <li>Strict role‑based access control</li>
+  <li>AI‑assisted decision making</li>
+  <li>End‑to‑end SLA governance</li>
+  <li>Full auditability and compliance</li>
+  <li>Scalable microservice architecture</li>
 </ul>
 
 <hr/>
+<h3>🧠 Output</h3>
+<h2>Login</h2>
+<img width="727" height="886" alt="image" src="https://github.com/user-attachments/assets/51f801f5-3a7c-41c4-8050-46a9a60438db" />
 
-<h2>🏆 Hackathon Value</h2>
-<p>
-This platform demonstrates:
+
+
 </p>
-<ul>
-  <li>Enterprise‑grade thinking</li>
-  <li>Real‑world operational impact</li>
-  <li>Scalable system design</li>
-  <li>Clear business and technical alignment</li>
-</ul>
+
+<p align="center">
+  <i>Figure: Authinticated Login</i>
+</p>
+<h2>FedEx Admin Dashboard</h2>
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/114ea15b-ca8a-45bf-8898-549da3429ae7" />
+
+
+
+
+
+</p>
+
+<p align="center">
+  <i>Figure: FedEx Admin Dashboard</i>
+</p>
+
+<h2>FedEx Finance/Operations</h2>
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/eb1f0a2e-f780-4c4f-a60e-5f249c5be4b8" />
+
+
+
+
+</p>
+
+<p align="center">
+  <i>Figure: FedEx Finance/Operations</i>
+</p>
+<h2>DCA User Dashboard</h2>
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/feec3eec-ea10-4e5d-a8c1-72dbf9c8ff77" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/84cf607f-7bc8-426b-9762-64dbc078a244" />
+
+
+
+
+
+</p>
+
+<p align="center">
+  <i>Figure: DCA User Dashboard</i>
+</p>
+<h2>Auditor Dashboard</h2>
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9c4f09e1-8d20-4d58-8d5d-bba9abe9d62e" />
+
+
+
+
+</p>
+
+<p align="center">
+  <i>Figure: Auditor Dashboard</i>
+</p>
+
+
+<h2>👥 Team Members</h2>
+
+<table border="1" cellpadding="10" cellspacing="0">
+  <tr>
+    <th>🎓 Register No</th>
+    <th>👤 Name</th>
+    <th>🧩 Role</th>
+  </tr>
+  <tr>
+    <td>111723203024</td>
+    <td>DHINESH</td>
+    <td>Team Leader & System Architect</td>
+  </tr>
+  <tr>
+    <td>111723203038</td>
+    <td>KG JAGADISH</td>
+    <td>Backend & Integration Engineer</td>
+  </tr>
+  <tr>
+    <td>111723203026</td>
+    <td>GANESAN A</td>
+    <td>AI Logic & Data Flow Designer</td>
+  </tr>
+</table>
 
 <hr/>
 
 <p align="center">
-  <b>📦 From Overdue to Recovery — Automated with Intelligence & Governance</b>
+  🚀 <b>Designed for scalability, transparency, and enterprise recovery excellence</b><br/>
+  🏆 <i>Hackathon‑ready | Judge‑friendly | Production‑inspired</i>
 </p>
