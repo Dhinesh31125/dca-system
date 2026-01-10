@@ -1,11 +1,7 @@
-const express = require('express');
-const app = express();
+require("dotenv").config();
+const app = require("./app");
 
-// DB connection
-const db = require('./config/db');
-
-app.use(express.json());
-
-app.listen(5000, () => {
-  console.log("Server running on port 5000");
-});
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () =>
+  console.log(`🚀 Backend running on port ${PORT}`)
+);
